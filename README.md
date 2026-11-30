@@ -111,7 +111,7 @@ status: building
 
 I’m always interested in thoughtful frontend work, UI engineering and open-source collaboration.
 
-**LinkedIn:** [linkedin.com/in/farhadsultan98](https://www.linkedin.com/in/farhadsultan98)  
+**LinkedIn:** [linkedin.com/in/farhadsultan98](https://www.linkedin.com/in/farhadsultan)  
 **Instagram:** [@ferhad.sultann](https://www.instagram.com/ferhad.sultann)  
 **GitHub:** [@ferhadsultan98](https://github.com/ferhadsultan98)
 
